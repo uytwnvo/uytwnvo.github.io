@@ -188,6 +188,21 @@ a.zoom img {
   font-size: 0.9em;
   margin: 0 0 8px;
 }
+.sidebar a.img-link {
+  display: block;
+  background: none;
+  padding: 0;
+  box-shadow: none;
+}
+
+.sidebar a.img-link img {
+  display: block;
+  width: 100%;
+}
+
+.sidebar a.img-link:hover {
+  opacity: 0.85;
+}
 @media (max-width: 700px) {
   body {
     flex-direction: column;
@@ -195,6 +210,10 @@ a.zoom img {
     gap: 20px;
   }
 
+  .sidebar a.img-link {
+    flex: 1 1 110px;
+  }  
+  
   .sidebar {
     width: auto;
     position: static;
