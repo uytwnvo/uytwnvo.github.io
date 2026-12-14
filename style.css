@@ -226,6 +226,9 @@ a.zoom img {
     flex: 1 1 auto;
     padding: 8px 10px;
     font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   header {
